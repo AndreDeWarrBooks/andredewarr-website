@@ -1015,6 +1015,7 @@
       <article class="policy-card">
         <h3>Privacy</h3>
         <p>We use the personal information supplied with your order only where needed to process and fulfil your purchase, answer enquiries and meet legal or accounting obligations.</p>
+        <p>We use Cloudflare Web Analytics and GoatCounter to understand website visits and, on the homepage, how often the author introduction video is played or reaches its end. GoatCounter does not use tracking cookies. These statistics are for internal website improvement, not advertising profiles. See <a href="https://www.goatcounter.com/privacy" rel="noopener noreferrer" target="_blank">GoatCounter’s privacy information</a>.</p>
         <ul>
           <li>This may include your name, email address, delivery address and order details.</li>
           <li>Payment processing is handled by PayPal; we do not receive your full card or bank details.</li>
@@ -1118,5 +1119,35 @@
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4f62019ed5b4b79bc45c690fa54ec13"}'></script><!-- End Cloudflare Web Analytics -->
   <!-- Before the Silence launch refresh: 2026-11-25 v2 -->
+<!-- GoatCounter: private homepage and author video statistics -->
+<script id="adw-goatcounter" data-goatcounter="https://andredewarrbooks.goatcounter.com/count" defer src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var video = document.querySelector('#about .author-introduction-video video');
+  if (!video) return;
+  var started = false;
+  var pending = [];
+  function flush() {
+    if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+    while (pending.length) window.goatcounter.count(pending.shift());
+  }
+  function record(path, title) {
+    pending.push({path: path, title: title, event: true, no_session: true});
+    flush();
+  }
+  document.getElementById('adw-goatcounter').addEventListener('load', flush);
+  video.addEventListener('playing', function () {
+    if (started) return;
+    started = true;
+    record('author-video-start', 'Author introduction – video started');
+  });
+  video.addEventListener('ended', function () {
+    if (!started) return;
+    record('author-video-end', 'Author introduction – video reached end');
+    started = false;
+  });
+})();
+</script>
+
 </body>
 </html>
