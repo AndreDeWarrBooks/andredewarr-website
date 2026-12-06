@@ -113,6 +113,13 @@
     .merch-body p{color:var(--muted);margin:8px 0 0}
     .merch-note{display:inline-block;margin-top:14px;padding:9px 14px;border-radius:999px;background:#eee7dc;color:#5c6470;font-size:13px;font-weight:700}
     .merch-next{margin-top:28px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--muted)}
+    .final-stock-gallery{display:grid;gap:10px;padding:14px;background:#eee8df;border-bottom:1px solid var(--line)}
+    .final-stock-gallery-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .final-stock-gallery-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .final-stock-gallery figure{margin:0;min-width:0}
+    .final-stock-gallery img{display:block;width:100%;height:220px;aspect-ratio:auto;object-fit:contain;background:#fff;border-radius:6px}
+    .final-stock-gallery figcaption{text-align:center;margin-top:6px;font-size:12px;font-weight:700;color:var(--muted)}
+    @media(max-width:640px){.final-stock-gallery img{height:170px}}
 
     .order-info{background:#fff}
     .policy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
@@ -583,20 +590,44 @@
     </div>
     <div class="merch-grid">
       <article class="merch-card">
+        <div class="final-stock-gallery final-stock-gallery-two">
+          <figure>
+            <img src="2027-scenic-calendar-cover-web.jpg" alt="André De Warr Books 2027 Scenic Calendar cover" class="protected-image" draggable="false" decoding="async" loading="lazy">
+            <figcaption>Scenic 2027</figcaption>
+          </figure>
+          <figure>
+            <img src="northbound-calendar-preview.webp" alt="Northbound 2027 Calendar preview" class="protected-image" draggable="false" decoding="async" loading="lazy">
+            <figcaption>Northbound 2027</figcaption>
+          </figure>
+        </div>
         <div class="merch-body">
-          <p class="status">Only 16 remaining</p>
-          <h3>2027 Wall Calendar</h3>
-          <p>A4 André De Warr Books 2027 calendar.</p>
+          <p class="status">Only 16 calendars remaining</p>
+          <h3>2027 Wall Calendars</h3>
+          <p>Choose from the Scenic 2027 Calendar or the Northbound 2027 Calendar. A4 portrait, top wire bound.</p>
           <div class="signed-price">£6.99</div>
           <p>UK postage is additional.</p>
           <a class="btn primary" href="mailto:contact@andredewarrbooks.com?subject=2027%20Calendar%20Order">Order a calendar</a>
         </div>
       </article>
       <article class="merch-card">
+        <div class="final-stock-gallery final-stock-gallery-three">
+          <figure>
+            <img src="2027-diary-blue.webp" alt="Blue André De Warr Books 2027 diary cover" class="protected-image" draggable="false" decoding="async" loading="lazy">
+            <figcaption>Blue</figcaption>
+          </figure>
+          <figure>
+            <img src="2027-diary-cream.webp" alt="Cream André De Warr Books 2027 diary cover" class="protected-image" draggable="false" decoding="async" loading="lazy">
+            <figcaption>Cream</figcaption>
+          </figure>
+          <figure>
+            <img src="2027-diary-scenic.webp" alt="Scenic André De Warr Books 2027 diary cover" class="protected-image" draggable="false" decoding="async" loading="lazy">
+            <figcaption>Scenic</figcaption>
+          </figure>
+        </div>
         <div class="merch-body">
-          <p class="status">Only 4 remaining</p>
-          <h3>2027 Diary</h3>
-          <p>André De Warr Books 2027 dated diary.</p>
+          <p class="status">Only 4 diaries remaining</p>
+          <h3>2027 Diaries</h3>
+          <p>Three André De Warr Books cover designs are shown above. Availability depends on the remaining four diaries.</p>
           <div class="signed-price">£14.99</div>
           <p>UK postage is additional.</p>
           <a class="btn primary" href="mailto:contact@andredewarrbooks.com?subject=2027%20Diary%20Order">Order a diary</a>
@@ -606,7 +637,7 @@
         <div class="merch-body">
           <p class="status">Best-value bundle</p>
           <h3>Calendar + Diary</h3>
-          <p>One 2027 wall calendar and one 2027 diary while stocks last.</p>
+          <p>Choose one of the remaining 2027 calendars and one available 2027 diary while stocks last.</p>
           <div class="signed-price">£19.99</div>
           <p>UK postage is additional.</p>
           <a class="btn primary" href="mailto:contact@andredewarrbooks.com?subject=2027%20Calendar%20and%20Diary%20Bundle">Order the bundle</a>
