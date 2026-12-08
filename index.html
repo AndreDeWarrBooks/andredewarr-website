@@ -569,13 +569,29 @@
     #merchandise .bookmark-collection-content{padding:0 20px 16px}
     #merchandise .bookmark-collection-content .bookmark-grid{margin:18px 0 0}
     @media(max-width:640px){#merchandise .bookmark-collection>summary{padding:14px}#merchandise .bookmark-collection-content{padding:0 10px 12px}}
-</style>
+
+    /* Reader review links */
+    #reviews{scroll-margin-top:180px;background:var(--night);color:#fff}
+    #reviews .review-intro{max-width:740px;margin:0 auto 28px;text-align:center}
+    #reviews .eyebrow{color:#e3c68f}
+    #reviews .review-intro p:not(.eyebrow){color:#f4f0e8}
+    #reviews .review-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+    #reviews .review-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#fcfaf6;color:#17212c;border:1px solid var(--gold);border-radius:8px;padding:14px 16px}
+    #reviews .review-item strong{flex:1 1 190px;line-height:1.4}
+    #reviews .review-item a{font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#193552}
+    #reviews .review-item a:focus-visible{outline:2px solid #193552;outline-offset:4px}
+    #reviews .review-audio{max-width:740px;margin:22px auto 0;padding:16px;border:1px solid var(--gold);border-radius:8px;text-align:center}
+    #reviews .review-audio a{color:#f3d69e;text-underline-offset:3px;font-weight:700}
+    #reviews .review-thanks{text-align:center;color:#f4f0e8;margin:24px 0 0}
+    @media(max-width:760px){#reviews .review-grid{grid-template-columns:1fr}#reviews{scroll-margin-top:160px}}
+
+  </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="brand" href="#home"><img class="header-logo protected-image" src="andre-de-warr-books-logo.png" alt="Original blue-and-gold André De Warr Books company logo" draggable="false" decoding="async"><span>Official author website</span></a>
-    <nav><a href="#books">Books</a><a href="#audiobook">Audiobook</a><a href="#merchandise">Bookmarks</a><a href="#about">About</a><a href="#news">News</a><a href="#contact">Contact</a><a href="#order-info">Order Info</a></nav>
+    <nav><a href="#books">Books</a><a href="#audiobook">Audiobook</a><a href="#merchandise">Bookmarks</a><a href="#about">About</a><a href="#news">News</a><a href="#reviews">Leave a Review</a><a href="#contact">Contact</a><a href="#order-info">Order Info</a></nav>
   </div>
 </header>
 
@@ -1089,6 +1105,36 @@
       <a href="https://www.facebook.com/share/1DebjLf98k/" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.instagram.com/andredewarrbooks/" target="_blank" rel="noopener">Instagram</a>
     </div>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="review-intro">
+      <p class="eyebrow">Support an independent author</p>
+      <h2 id="reviews-title">Your opinion matters</h2>
+      <p>Have you read or listened to one of my books? An honest review helps other readers discover my stories. Thank you for taking the time to share your thoughts.</p>
+      <p>Choose your book below. On Amazon, open the correct book or edition and select the customer reviews section to write your review. You may need to sign in.</p>
+    </div>
+    <ul class="review-grid">
+      <li class="review-item"><strong>Just a Girl Who Loves Books</strong><a href="https://amzn.eu/d/0fAlXioG" target="_blank" rel="noopener noreferrer" aria-label="Review Just a Girl Who Loves Books on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Before the Silence</strong><a href="https://amzn.eu/d/0gOBgk3S" target="_blank" rel="noopener noreferrer" aria-label="Review Before the Silence on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>The Troubles and Tribulations in the Life of a Nobody</strong><a href="https://amzn.eu/d/04O5prsP" target="_blank" rel="noopener noreferrer" aria-label="Review The Troubles and Tribulations in the Life of a Nobody on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>The Long Road Home</strong><a href="https://amzn.eu/d/0hb4KW0d" target="_blank" rel="noopener noreferrer" aria-label="Review The Long Road Home on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Northbound</strong><a href="https://amzn.eu/d/03QSdKdl" target="_blank" rel="noopener noreferrer" aria-label="Review Northbound on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>What We Leave Behind</strong><a href="https://amzn.eu/d/04oAApAZ" target="_blank" rel="noopener noreferrer" aria-label="Review What We Leave Behind on Amazon UK (opens in a new tab)">Review on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Cookie &amp; Mia: Christmas Stories</strong><a href="https://www.amazon.co.uk/s?k=Cookie+%26+Mia+Christmas+Stories+Andre+De+Warr" target="_blank" rel="noopener noreferrer" aria-label="Find Cookie &amp; Mia: Christmas Stories on Amazon UK (opens in a new tab)">Find on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Cookie &amp; Mia's Twelve Days of Christmas</strong><a href="https://www.amazon.co.uk/s?k=Cookie+Mia+Twelve+Days+of+Christmas+Andre+De+Warr" target="_blank" rel="noopener noreferrer" aria-label="Find Cookie &amp; Mia's Twelve Days of Christmas on Amazon UK (opens in a new tab)">Find on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Cookie and Mia's Adventure Colouring Book</strong><a href="https://www.amazon.co.uk/s?k=Cookie+and+Mia%27s+Adventure+Colouring+Book+Andre+De+Warr" target="_blank" rel="noopener noreferrer" aria-label="Find Cookie and Mia's Adventure Colouring Book on Amazon UK (opens in a new tab)">Find on Amazon &rarr;</a></li>
+      <li class="review-item"><strong>Cookie and Mia's Christmas Colouring Book</strong><a href="https://www.amazon.co.uk/s?k=Cookie+and+Mia%27s+Christmas+Colouring+Book+Andre+De+Warr" target="_blank" rel="noopener noreferrer" aria-label="Find Cookie and Mia's Christmas Colouring Book on Amazon UK (opens in a new tab)">Find on Amazon &rarr;</a></li>
+    </ul>
+    <div class="review-audio">
+      <h3>Audiobook listeners</h3>
+      <p>The Troubles and Tribulations in the Life of a Nobody</p>
+      <a href="https://www.audible.co.uk/pd/B0HNHCZ1FJ" target="_blank" rel="noopener noreferrer">Review on Audible &rarr;</a>
+      <p>Sign in to Audible and rate or review the audiobook if eligible.</p>
+    </div>
+    <p class="review-thanks">Thank you for supporting André De Warr Books.</p>
   </div>
 </section>
 </main>
