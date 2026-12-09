@@ -585,6 +585,36 @@
     #reviews .review-thanks{text-align:center;color:#f4f0e8;margin:24px 0 0}
     @media(max-width:760px){#reviews .review-grid{grid-template-columns:1fr}#reviews{scroll-margin-top:160px}}
 
+
+    /* Uniform catalogue cover frames: preserve each original image's proportions. */
+    #books .book-card:not(.book-card-featured)>img:not([hidden]),
+    #books .book-card.book-card-featured>img:not([hidden]),
+    #ebooks .book-card>img{
+      display:block;
+      box-sizing:border-box;
+      width:min(100%,220px);
+      height:auto;
+      aspect-ratio:2/3;
+      max-height:none;
+      object-fit:contain;
+      padding:0;
+      margin:16px auto 0;
+      border:0;
+      background:#f5f2ed;
+      align-self:start;
+      justify-self:center;
+    }
+    #ebooks .book-card>img{margin:16px auto 0}
+    @media(max-width:700px){
+      #books .book-card:not(.book-card-featured)>img:not([hidden]),
+      #books .book-card.book-card-featured>img:not([hidden]),
+      #ebooks .book-card>img{
+        width:min(100%,220px);
+        height:auto;
+        max-height:none;
+        aspect-ratio:2/3;
+      }
+    }
   </style>
 </head>
 <body>
