@@ -619,6 +619,21 @@
         height:330px!important;
       }
     }
+
+    /* The original What We Leave Behind artwork is 4:5, not 2:3.
+       Match the other covers' visible height rather than their width. */
+    #books #what-we-leave-behind{grid-template-columns:216px minmax(0,1fr)}
+    #books #what-we-leave-behind>img:not([hidden]),
+    #ebooks .book-card>img[src="what-we-leave-behind-cover-hq.webp"]{
+      width:216px;height:270px;max-width:100%;object-fit:contain
+    }
+    @media(max-width:700px){
+      #books #what-we-leave-behind{grid-template-columns:1fr}
+      #books #what-we-leave-behind>img:not([hidden]),
+      #ebooks .book-card>img[src="what-we-leave-behind-cover-hq.webp"]{
+        width:264px;height:330px!important
+      }
+    }
   </style>
 </head>
 <body>
