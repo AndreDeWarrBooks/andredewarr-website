@@ -286,6 +286,9 @@
     .merch-section{background:#f8f7f4}
     .dark{background:var(--night)}
     #about .about p{font-size:18px;line-height:1.7}
+    #about .author-photo > img[src="author-writing-navy-shirt.webp"]{
+      filter:saturate(.87) contrast(.945) brightness(1.018) url(#author-portrait-cool);
+    }
     .author-photo,.journey-photo{border-radius:12px;box-shadow:none}
     .merch-jump{margin-bottom:22px}
     .launch-notice{background:var(--night)}
@@ -730,6 +733,17 @@
 <section class="dark" id="about">
   <div class="wrap about">
     <div class="author-photo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="author-portrait-cool" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+              <feFuncR type="linear" slope=".977"/>
+              <feFuncG type="linear" slope="1"/>
+              <feFuncB type="linear" slope="1.035"/>
+            </feComponentTransfer>
+          </filter>
+        </defs>
+      </svg>
       <img src="author-writing-navy-shirt.webp" alt="André De Warr writing at his desk in a navy shirt" class="protected-image" draggable="false" decoding="async" loading="lazy">
     </div>
     <div>
