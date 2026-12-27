@@ -633,6 +633,20 @@
     #audiobook .audiobook-retailer-link{font-size:14px;color:#f1e3ca;text-decoration:underline;text-underline-offset:3px}
 
     #audiobook .audiobook-distribution-note{font-size:14px;margin-top:14px;color:#f1e3ca}
+  
+    #books .cookie-mia-pair{
+      grid-column:1/-1;display:grid;gap:26px;grid-template-columns:repeat(2,minmax(0,1fr))
+    }
+    #books .cookie-mia-pair>.book-card{
+      grid-column:auto;display:flex;flex-direction:column;align-items:stretch;min-width:0
+    }
+    #books .cookie-mia-pair>.book-card.book-card-featured>img:not([hidden]){
+      width:100%;height:clamp(240px,28vw,340px);margin:0;padding:20px;
+      object-fit:contain;align-self:center;background:#f5f2ed;border-bottom:1px solid var(--line)
+    }
+    #books .cookie-mia-pair>.book-card>.book-body{padding:clamp(20px,2.4vw,32px);align-self:stretch}
+    #books .cookie-mia-pair>.book-card h3{font-size:clamp(26px,2.5vw,32px)}
+    @media(max-width:760px){#books .cookie-mia-pair{grid-template-columns:minmax(0,1fr)}}
   </style>
 </head>
 <body>
@@ -870,6 +884,7 @@
           <p class="signed-small">Subject to stock availability. UK postage is additional and calculated during checkout.</p></div></details>
         </div>
       </article>
+      <div class="cookie-mia-pair">
       <article class="book-card book-card-featured" id="cookie-mia-adventure-book" aria-labelledby="cookie-mia-adventure-book-title">
         <img class="book-cover-image protected-image" src="cookie-mia-adventure-cover.avif" alt="Cookie and Mia's Adventure Colouring Book front cover featuring both dogs outdoors with a map and compass" loading="lazy" decoding="async" draggable="false">
         <div class="book-body">
@@ -900,6 +915,7 @@
           <div class="buttons"><a class="btn secondary" href="/cookie-mia-big-adventure.html">Read about this book</a></div>
         </div>
       </article>
+      </div>
     </div>
   </div>
 </section>
